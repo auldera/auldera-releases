@@ -6,6 +6,75 @@
   "entries": [
     {
       "version": "0.1.0",
+      "build": "3173",
+      "channel": "nightly",
+      "pub_date": "Sat, 21 Nov 2026 17:43:46 +0000",
+      "title": "Auldera 0.1.0 (3173)",
+      "enclosure": {
+        "url": "https://releases.auldera.com/Auldera-0.1.0-3173.dmg",
+        "length": 87749675,
+        "type": "application/octet-stream",
+        "ed_signature": "XEf7A31NIxKOhBJnEyICO3taN9aA/2khp9y19KFcmjj3uitDwqu1B11eDOoG+okVoUFNRMrecx5LD40cMhY6Cg=="
+      },
+      "git_sha": "ea23bcc8b283b889166f37d2dba5debdf45cbbc4",
+      "release_notes": [
+        "Search transcripts, edit speakers, and export recordings. Search across saved transcripts, jump to cited words, name speakers, flag lines, play quoted audio, and export recordings from the meeting page.",
+        "Faster live meetings and reliable recording stops. Keep typing notes while a recording finishes, stop the exact recording you chose, and stay responsive throughout long live meetings.",
+        "Keyboard navigation across meetings and projects. Browse past meetings, organize projects, and prepare for upcoming conversations with consistent navigation and keyboard controls.",
+        "Dependable settings, plugin changes, and setup. See clear feedback for plugin and connected-app changes, turn feature providers off reliably, and keep your place during setup and updates.",
+        "Plus 2 smaller fixes. Asking questions from Canvas keeps the tab open, answer views stay under their answer, and saved-meeting question boxes match live meetings."
+      ],
+      "whats_new": {
+        "build": "3173",
+        "date": "2026-11-21",
+        "headline": "Search saved meeting transcripts, edit speakers, export recordings, and navigate projects with the keyboard.",
+        "items": [
+          {
+            "body": "Search across saved transcripts, jump to cited words, name speakers, flag lines, play quoted audio, and export recordings from the meeting page.",
+            "icon": "waveform",
+            "kind": "new",
+            "title": "Search transcripts, edit speakers, and export recordings"
+          },
+          {
+            "body": "Keep typing notes while a recording finishes, stop the exact recording you chose, and stay responsive throughout long live meetings.",
+            "icon": "mic",
+            "kind": "improved",
+            "title": "Faster live meetings and reliable recording stops"
+          },
+          {
+            "body": "Browse past meetings, organize projects, and prepare for upcoming conversations with consistent navigation and keyboard controls.",
+            "icon": "calendar",
+            "kind": "improved",
+            "title": "Keyboard navigation across meetings and projects"
+          },
+          {
+            "body": "See clear feedback for plugin and connected-app changes, turn feature providers off reliably, and keep your place during setup and updates.",
+            "icon": "gearshape",
+            "kind": "fixed",
+            "title": "Dependable settings, plugin changes, and setup"
+          },
+          {
+            "body": "Asking questions from Canvas keeps the tab open, answer views stay under their answer, and saved-meeting question boxes match live meetings.",
+            "icon": "wrench.and.screwdriver",
+            "kind": "fixed",
+            "rollup": 2,
+            "title": "Plus 2 smaller fixes"
+          }
+        ],
+        "schemaVersion": 1,
+        "size": "medium",
+        "version": "0.1.0"
+      },
+      "continuity": {
+        "status": "blocked",
+        "failure_stage": "guest_account_enrollment",
+        "coverage": "full-v1",
+        "run_id": "f8134c3f-b8f5-45b1-a24c-b3a886cb2681",
+        "workflow_run": "https://github.com/auldera/auldera-macos/actions/runs/44927688125"
+      }
+    },
+    {
+      "version": "0.1.0",
       "build": "3158",
       "channel": "nightly",
       "pub_date": "Thu, 19 Nov 2026 14:42:39 +0000",
@@ -388,27 +457,6 @@
         "coverage": "full-v1",
         "run_id": "eb87d019-fdf4-484f-b697-bd5b2076a477",
         "workflow_run": "https://github.com/auldera/auldera-macos/actions/runs/43218473596"
-      }
-    },
-    {
-      "version": "0.1.0",
-      "build": "2995",
-      "channel": "nightly",
-      "pub_date": "Tue, 10 Nov 2026 13:40:09 +0000",
-      "title": "Auldera 0.1.0 (2995)",
-      "enclosure": {
-        "url": "https://releases.auldera.com/Auldera-0.1.0-2995.dmg",
-        "length": 68599117,
-        "type": "application/octet-stream",
-        "ed_signature": "mrEG3kb6zUetEEq/wjVlDR7wTwNlgIMsnQ6He4bBpy1xZzq10YNxEJOHwGEjV5WEzIG9ObRkeM94Xs017R6LBw=="
-      },
-      "git_sha": "7b57d755220b61baaab572926dcbc4432ec121ce",
-      "continuity": {
-        "status": "blocked",
-        "failure_stage": "InfrastructureBlocked",
-        "coverage": "full-v1",
-        "run_id": "1713f471-f5f8-4f76-a245-23c1896e027a",
-        "workflow_run": "https://github.com/auldera/auldera-macos/actions/runs/42824680176"
       }
     },
     {
