@@ -6,6 +6,12 @@
     <description>Most recent updates to Auldera</description>
     <language>en</language>
     <item>
+      <title>Auldera 0.1.0 (3356)</title>
+      <pubDate>Sat, 28 Nov 2026 14:47:20 +0000</pubDate>
+      <sparkle:channel>nightly</sparkle:channel>
+      <enclosure url="https://releases.auldera.com/Auldera-0.1.0-3356.dmg" sparkle:version="3356" sparkle:shortVersionString="0.1.0" length="84702469" type="application/octet-stream" sparkle:edSignature="WRmxaPOpicd5QMh5725vb+hP3ketc8CXHCdJixjfclcqus4OzCMvToq8hOgeTlZUEqNkkWBDhd+mcJ7ZrFj1Bg=="/>
+    </item>
+    <item>
       <title>Auldera 0.1.0 (3173)</title>
       <pubDate>Sat, 21 Nov 2026 17:43:46 +0000</pubDate>
       <sparkle:channel>nightly</sparkle:channel>
@@ -46,12 +52,6 @@
       <pubDate>Mon, 16 Nov 2026 07:20:10 +0000</pubDate>
       <sparkle:channel>nightly</sparkle:channel>
       <enclosure url="https://releases.auldera.com/Auldera-0.1.0-3082.dmg" sparkle:version="3082" sparkle:shortVersionString="0.1.0" length="87325564" type="application/octet-stream" sparkle:edSignature="ppvw6EuoHdarEOLNJjVUvmSVNc3qcwOKpWyx/Bii2X3gxohMo+9J3lCUAQ3BdHgjKYrqh1Uc5XFLVYZfB3QRAQ=="/>
-    </item>
-    <item>
-      <title>Auldera 0.1.0 (3029)</title>
-      <pubDate>Thu, 12 Nov 2026 13:21:31 +0000</pubDate>
-      <sparkle:channel>nightly</sparkle:channel>
-      <enclosure url="https://releases.auldera.com/Auldera-0.1.0-3029.dmg" sparkle:version="3029" sparkle:shortVersionString="0.1.0" length="69052559" type="application/octet-stream" sparkle:edSignature="yRbGV/PeeujRDg+4YivF0GF9DgxuB8W6L5OpLI/CGrLEoTHJcOWjDJyc8Jhmh1nP1mBwUUAukXYalpw+Q5GNCg=="/>
     </item>
     <item>
       <title>Auldera 0.1.0 (7)</title>
