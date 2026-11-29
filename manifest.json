@@ -6,6 +6,75 @@
   "entries": [
     {
       "version": "0.1.0",
+      "build": "3396",
+      "channel": "nightly",
+      "pub_date": "Sun, 29 Nov 2026 14:28:09 +0000",
+      "title": "Auldera 0.1.0 (3396)",
+      "enclosure": {
+        "url": "https://releases.auldera.com/Auldera-0.1.0-3396.dmg",
+        "length": 84644865,
+        "type": "application/octet-stream",
+        "ed_signature": "uQeKFUUcDOPkqFus6UlfWMIsF8PcAiwqiZKAkjHnlQKqxendN0S+qplAfrTJ9JRdBhA9E/+AEpm7McZ/Om37BA=="
+      },
+      "git_sha": "7c3079c846edd14696ca2438450c1070dd38b762",
+      "release_notes": [
+        "Synthetic meetings and devices only; no meeting audio. Synthetic meetings and devices only; no meeting audio, transcripts or credentials.",
+        "Add-on failures now appear as one quiet inline. Add-on failures now appear as one quiet inline notice beside the affected meeting task or add-on with real \"Try again\" (when available) and \"Copy details for AI",
+        "Synthetic scripted lanes only; no meeting audio or. Synthetic scripted lanes only; no meeting audio or transcripts.",
+        "Synthetic sessions and Zoom readings only; no meeting. Synthetic sessions and Zoom readings only; no meeting audio or transcripts.",
+        "Synthetic sessions only; no meeting audio or transcripts. Synthetic sessions only; no meeting audio or transcripts.",
+        "Plus 1 smaller fix. Small fixes and tidy-ups across the app."
+      ],
+      "whats_new": {
+        "build": "3396",
+        "date": "2026-11-29",
+        "headline": "6 improvements in this build.",
+        "items": [
+          {
+            "body": "Synthetic meetings and devices only; no meeting audio, transcripts or credentials.",
+            "icon": "wand.and.stars",
+            "kind": "improved",
+            "title": "Synthetic meetings and devices only; no meeting audio"
+          },
+          {
+            "body": "Add-on failures now appear as one quiet inline notice beside the affected meeting task or add-on with real \"Try again\" (when available) and \"Copy details for AI",
+            "icon": "wand.and.stars",
+            "kind": "improved",
+            "title": "Add-on failures now appear as one quiet inline"
+          },
+          {
+            "body": "Synthetic scripted lanes only; no meeting audio or transcripts.",
+            "icon": "wand.and.stars",
+            "kind": "improved",
+            "title": "Synthetic scripted lanes only; no meeting audio or"
+          },
+          {
+            "body": "Synthetic sessions and Zoom readings only; no meeting audio or transcripts.",
+            "icon": "wand.and.stars",
+            "kind": "improved",
+            "title": "Synthetic sessions and Zoom readings only; no meeting"
+          },
+          {
+            "body": "Synthetic sessions only; no meeting audio or transcripts.",
+            "icon": "wand.and.stars",
+            "kind": "improved",
+            "title": "Synthetic sessions only; no meeting audio or transcripts"
+          },
+          {
+            "body": "Small fixes and tidy-ups across the app.",
+            "icon": "wrench.and.screwdriver",
+            "kind": "fixed",
+            "rollup": 1,
+            "title": "Plus 1 smaller fix"
+          }
+        ],
+        "schemaVersion": 1,
+        "size": "medium",
+        "version": "0.1.0"
+      }
+    },
+    {
+      "version": "0.1.0",
       "build": "3356",
       "channel": "nightly",
       "pub_date": "Sat, 28 Nov 2026 14:47:20 +0000",
@@ -433,52 +502,6 @@
         "coverage": "full-v1",
         "run_id": "eb4276d0-ddf2-41ec-b8ca-5074b7112a35",
         "workflow_run": "https://github.com/auldera/auldera-macos/actions/runs/43878324373"
-      }
-    },
-    {
-      "version": "0.1.0",
-      "build": "3082",
-      "channel": "nightly",
-      "pub_date": "Mon, 16 Nov 2026 07:20:10 +0000",
-      "title": "Auldera 0.1.0 (3082)",
-      "enclosure": {
-        "url": "https://releases.auldera.com/Auldera-0.1.0-3082.dmg",
-        "length": 87325564,
-        "type": "application/octet-stream",
-        "ed_signature": "ppvw6EuoHdarEOLNJjVUvmSVNc3qcwOKpWyx/Bii2X3gxohMo+9J3lCUAQ3BdHgjKYrqh1Uc5XFLVYZfB3QRAQ=="
-      },
-      "git_sha": "2196b5071b49c723113ca6787fe71ca31ed1d499",
-      "release_notes": [
-        "Creating a new plugin from an installed app or disk image keeps the new folder editable, and plugins receive accurate meeting privacy status when they run.",
-        "Setup now offers optional steps to copy prompts for connecting an assistant to your meetings or installing the plugin-creation guide.",
-        "The Pin shortcut is now Option-Command-P to avoid conflicting with window minimize, and summary feedback buttons show clean outline icons at rest.",
-        "Opening and navigating long transcripts avoids redundant background refolding between frames, and app launch loads your meeting library earlier after recovery.",
-        "Canvas views continue saving reliably when new speech or meeting summaries arrive while a view is being composed.",
-        "Turn connected app access on or off from Plugins, review preparation note suggestions directly on upcoming meetings, and expose chosen Canvas views to connected apps.",
-        "Place plugin views and custom panels across preparation, project, home, notes, and settled meeting pages, and customize Dynamic UI behavior from Plugins.",
-        "Run plugin commands from the command palette or meeting menu, use plugin themes, and toggle built-in calendar preparation, folder publishing, and Apple Reminders features per project or across your library.",
-        "Sync your library across your devices with Standard or end-to-end encrypted Private custody, manage your sync passphrase or delete synced data from Settings, share Standard meetings by link or email invite, and read meetings others have shared with you in Shared with me.",
-        "Built-in plugins and the MCP bridge now ship ready to run inside nightly and release installs, and nightly builds connect to the unified Auldera account service.",
-        "A new library opens with a short made-up meeting that shows the Summary, quoted answers and a Canvas composed as you watch, with your first recording one press away.",
-        "Settings > AI now shows usage and saved comparisons, and says when transcription is ready on your Mac.",
-        "Settings > Projects now opens the Projects view, where you add and change projects.",
-        "Auldera can follow your Mac's light and dark setting, or stay light or dark, and every theme now has a light and a dark version.",
-        "Sign in to Auldera with Apple or an emailed code, right in Settings.",
-        "Feedback, Support and About are in the Help and Auldera menus, and no longer repeated in Settings.",
-        "Settings has a Storage page that shows where your meetings are kept and how much room they take.",
-        "Automatic recording now has one place in Settings, under Recording, and speaker names have their own Speakers page.",
-        "Plugins are on: the Canvas tab composes views of a meeting as it happens, and Ask can answer with a view.",
-        "Settings has a tidier sidebar with an icon for each section, and each page says what it is for.",
-        "Settings looks like a Mac app: real pop-up menus, buttons that look like buttons, and tidier rows.",
-        "VoiceOver now reads \"Show in Finder\" and \"Reconnect\" in Settings without a stray dot before them.",
-        "Meeting reminders now look and sit like a Mac notification in the top right corner, stay above other notifications, and offer Join and Record and Join as one-click buttons."
-      ],
-      "continuity": {
-        "status": "blocked",
-        "failure_stage": "InfrastructureBlocked",
-        "coverage": "full-v1",
-        "run_id": "f4c08ae9-6939-4e91-9c86-a3da47cf81ee",
-        "workflow_run": "https://github.com/auldera/auldera-macos/actions/runs/43821620557"
       }
     },
     {
