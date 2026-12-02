@@ -6,6 +6,20 @@
   "entries": [
     {
       "version": "0.1.0",
+      "build": "3421",
+      "channel": "nightly",
+      "pub_date": "Wed, 02 Dec 2026 05:50:29 +0000",
+      "title": "Auldera 0.1.0 (3421)",
+      "enclosure": {
+        "url": "https://releases.auldera.com/Auldera-0.1.0-3421.dmg",
+        "length": 84689753,
+        "type": "application/octet-stream",
+        "ed_signature": "VHbt0wxkq7IP2/v7ztcEA7WBdlUg8wcDIkqYM5uEXhJD6fgrDP8wc6Z1Rb3bipvw2jI6DcQCVSSIaddCTGOeBA=="
+      },
+      "git_sha": "94d4d9bbc23b3e504e5cf5dfd9c8a32bcaa48d90"
+    },
+    {
+      "version": "0.1.0",
       "build": "3406",
       "channel": "nightly",
       "pub_date": "Wed, 02 Dec 2026 00:12:03 +0000",
@@ -430,68 +444,6 @@
         "coverage": "full-v1",
         "run_id": "2642cec2-cb53-48f4-89a6-a6262ea541d4",
         "workflow_run": "https://github.com/auldera/auldera-macos/actions/runs/44062542205"
-      }
-    },
-    {
-      "version": "0.1.0",
-      "build": "3097",
-      "channel": "nightly",
-      "pub_date": "Tue, 17 Nov 2026 06:51:57 +0000",
-      "title": "Auldera 0.1.0 (3097)",
-      "enclosure": {
-        "url": "https://releases.auldera.com/Auldera-0.1.0-3097.dmg",
-        "length": 87498980,
-        "type": "application/octet-stream",
-        "ed_signature": "SqloDjhNUOrPzJ3Xhn7FC5k2bLIYs7vGF+wsuUCfq2e39bzn+z4StOcFcCgyTMD0ozwUNmZJYSfH248nx44kAg=="
-      },
-      "git_sha": "a1d0107a8be1661d9c224ca5e7829caa4592377a",
-      "release_notes": [
-        "Full-window Projects and Home with easier filing. Pick meetings right when you create a project, browse Home and Projects across the full window, and count on project choices to stick.",
-        "Lighter on-device summaries and clearer error messages. On-device summaries stay within length limits, ease off sooner when memory is tight, and name OpenRouter clearly when a live update is refused.",
-        "Steadier recording when switching audio devices. Switch headphones or speakers mid-meeting without losing system audio recording.",
-        "Plus 1 smaller fix. Diagnostics recover cleanly after an interrupted run and stop retrying refused reports."
-      ],
-      "whats_new": {
-        "build": "3097",
-        "date": "2026-11-17",
-        "headline": "Pick meetings when creating a project, browse a cleaner full-window layout, and get steadier audio and summaries.",
-        "items": [
-          {
-            "body": "Pick meetings right when you create a project, browse Home and Projects across the full window, and count on project choices to stick.",
-            "icon": "folder",
-            "kind": "new",
-            "title": "Full-window Projects and Home with easier filing"
-          },
-          {
-            "body": "On-device summaries stay within length limits, ease off sooner when memory is tight, and name OpenRouter clearly when a live update is refused.",
-            "icon": "sparkles",
-            "kind": "improved",
-            "title": "Lighter on-device summaries and clearer error messages"
-          },
-          {
-            "body": "Switch headphones or speakers mid-meeting without losing system audio recording.",
-            "icon": "waveform",
-            "kind": "fixed",
-            "title": "Steadier recording when switching audio devices"
-          },
-          {
-            "body": "Diagnostics recover cleanly after an interrupted run and stop retrying refused reports.",
-            "icon": "wrench.and.screwdriver",
-            "kind": "fixed",
-            "rollup": 1,
-            "title": "Plus 1 smaller fix"
-          }
-        ],
-        "schemaVersion": 1,
-        "size": "medium",
-        "version": "0.1.0"
-      },
-      "continuity": {
-        "status": "blocked",
-        "failure_stage": "InfrastructureBlocked",
-        "coverage": "full-v1",
-        "run_id": "52fc5302-f87a-4960-8bb2-8f6640faa2c5",
-        "workflow_run": "https://github.com/auldera/auldera-macos/actions/runs/44031565178"
       }
     },
     {
