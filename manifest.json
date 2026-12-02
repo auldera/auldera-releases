@@ -6,6 +6,20 @@
   "entries": [
     {
       "version": "0.1.0",
+      "build": "3406",
+      "channel": "nightly",
+      "pub_date": "Wed, 02 Dec 2026 00:12:03 +0000",
+      "title": "Auldera 0.1.0 (3406)",
+      "enclosure": {
+        "url": "https://releases.auldera.com/Auldera-0.1.0-3406.dmg",
+        "length": 84355635,
+        "type": "application/octet-stream",
+        "ed_signature": "ygN26KCc+LFb9B04Wa22lhFf70V/WlA64EJHfCSYjcb4HnvxIpnEUATnIcLaK+S0HZyzpM9MZktCjApTahJ/BA=="
+      },
+      "git_sha": "f8be93c73fe9baea5e7ca120a43285f26af30537"
+    },
+    {
+      "version": "0.1.0",
       "build": "3396",
       "channel": "nightly",
       "pub_date": "Sun, 29 Nov 2026 14:28:09 +0000",
@@ -478,30 +492,6 @@
         "coverage": "full-v1",
         "run_id": "52fc5302-f87a-4960-8bb2-8f6640faa2c5",
         "workflow_run": "https://github.com/auldera/auldera-macos/actions/runs/44031565178"
-      }
-    },
-    {
-      "version": "0.1.0",
-      "build": "3084",
-      "channel": "nightly",
-      "pub_date": "Mon, 16 Nov 2026 14:56:39 +0000",
-      "title": "Auldera 0.1.0 (3084)",
-      "enclosure": {
-        "url": "https://releases.auldera.com/Auldera-0.1.0-3084.dmg",
-        "length": 87340304,
-        "type": "application/octet-stream",
-        "ed_signature": "wXOYXlGrWVI7z0oVDU5NuWV6n/Nq4XbuBpggBvsMzsvmd6478D+Diqta00P501wDbhRuNdkfB4fDvrEMk/X6Aw=="
-      },
-      "git_sha": "37d5b7cf7beedf5e660baa67f26dbd87c2eb8def",
-      "release_notes": [
-        "Fix switching between Standard and Private Sync, resetting a Private library, changing a Private password, and deleting synced data after a Sync v2 library raises its schema floor."
-      ],
-      "continuity": {
-        "status": "blocked",
-        "failure_stage": "InfrastructureBlocked",
-        "coverage": "full-v1",
-        "run_id": "eb4276d0-ddf2-41ec-b8ca-5074b7112a35",
-        "workflow_run": "https://github.com/auldera/auldera-macos/actions/runs/43878324373"
       }
     },
     {
