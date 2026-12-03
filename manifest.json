@@ -6,6 +6,20 @@
   "entries": [
     {
       "version": "0.1.0",
+      "build": "3497",
+      "channel": "nightly",
+      "pub_date": "Thu, 03 Dec 2026 05:53:39 +0000",
+      "title": "Auldera 0.1.0 (3497)",
+      "enclosure": {
+        "url": "https://releases.auldera.com/Auldera-0.1.0-3497.dmg",
+        "length": 84623161,
+        "type": "application/octet-stream",
+        "ed_signature": "9Z7sZYT7Q5qAFHSrdSaE1UIYgpz2uL7FXjfp0jALkbbNwIKwrdemt8RjWXhBVrHS0/CrGAHJTvVgfO4AUgcxBA=="
+      },
+      "git_sha": "11c36e9529885bb52abc55cb89ba9746b109734a"
+    },
+    {
+      "version": "0.1.0",
       "build": "3421",
       "channel": "nightly",
       "pub_date": "Wed, 02 Dec 2026 05:50:29 +0000",
@@ -382,68 +396,6 @@
         "coverage": "full-v1",
         "run_id": "02708104-41d5-4c98-9880-e6ef46db9045",
         "workflow_run": "https://github.com/auldera/auldera-macos/actions/runs/44330690947"
-      }
-    },
-    {
-      "version": "0.1.0",
-      "build": "3108",
-      "channel": "nightly",
-      "pub_date": "Tue, 17 Nov 2026 10:34:00 +0000",
-      "title": "Auldera 0.1.0 (3108)",
-      "enclosure": {
-        "url": "https://releases.auldera.com/Auldera-0.1.0-3108.dmg",
-        "length": 87279868,
-        "type": "application/octet-stream",
-        "ed_signature": "yDb38LPLKUGiol4TpWRXjWEG9aLTTxkQvWM/8jU19q0GJzxf0WdVvqdytERfEHjznzjPBH2bcjfnUt95WWuMAg=="
-      },
-      "git_sha": "fdc074b927c54ae32dc101f67bd47fcdd5974ad1",
-      "release_notes": [
-        "Actionable meeting reminders and automatic updates. Join and record meetings from Mac notifications, start scheduled Zoom recordings on time, and let updates install automatically when you quit.",
-        "Calmer meeting view and quick project creation. Create projects right from the Project pill, browse calmer meeting headers and menus, and rely on steadier exports, imports, and search.",
-        "More accurate transcripts for long meetings. Long meetings keep their punctuation and capital letters from start to finish while dropping fewer words.",
-        "Plus 3 smaller fixes. Fixes for sidebar project links, large-text labels on Home, and background sync retries when signed out."
-      ],
-      "whats_new": {
-        "build": "3108",
-        "date": "2026-11-17",
-        "headline": "Join and record meetings from Mac notifications, create projects on the spot, and get cleaner long transcripts.",
-        "items": [
-          {
-            "body": "Join and record meetings from Mac notifications, start scheduled Zoom recordings on time, and let updates install automatically when you quit.",
-            "icon": "bell",
-            "kind": "new",
-            "title": "Actionable meeting reminders and automatic updates"
-          },
-          {
-            "body": "Create projects right from the Project pill, browse calmer meeting headers and menus, and rely on steadier exports, imports, and search.",
-            "icon": "doc.text",
-            "kind": "improved",
-            "title": "Calmer meeting view and quick project creation"
-          },
-          {
-            "body": "Long meetings keep their punctuation and capital letters from start to finish while dropping fewer words.",
-            "icon": "waveform",
-            "kind": "fixed",
-            "title": "More accurate transcripts for long meetings"
-          },
-          {
-            "body": "Fixes for sidebar project links, large-text labels on Home, and background sync retries when signed out.",
-            "icon": "wrench.and.screwdriver",
-            "kind": "fixed",
-            "rollup": 3,
-            "title": "Plus 3 smaller fixes"
-          }
-        ],
-        "schemaVersion": 1,
-        "size": "medium",
-        "version": "0.1.0"
-      },
-      "continuity": {
-        "status": "blocked",
-        "failure_stage": "InfrastructureBlocked",
-        "coverage": "full-v1",
-        "run_id": "2642cec2-cb53-48f4-89a6-a6262ea541d4",
-        "workflow_run": "https://github.com/auldera/auldera-macos/actions/runs/44062542205"
       }
     },
     {
