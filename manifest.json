@@ -6,6 +6,20 @@
   "entries": [
     {
       "version": "0.1.0",
+      "build": "3542",
+      "channel": "nightly",
+      "pub_date": "Fri, 04 Dec 2026 05:59:16 +0000",
+      "title": "Auldera 0.1.0 (3542)",
+      "enclosure": {
+        "url": "https://releases.auldera.com/Auldera-0.1.0-3542.dmg",
+        "length": 84968133,
+        "type": "application/octet-stream",
+        "ed_signature": "AIG6ahBOeChg8j8WMa63QzrZ4hOnF+xN7Hs/86uRRM9mKUXd5/2aotSqsX3xTnQdFpx4ROy4H73PHz1dpo2ACA=="
+      },
+      "git_sha": "f101ed4baf7f819778e9f650d8be6d99312510fe"
+    },
+    {
+      "version": "0.1.0",
       "build": "3497",
       "channel": "nightly",
       "pub_date": "Thu, 03 Dec 2026 05:53:39 +0000",
@@ -320,82 +334,6 @@
         "coverage": "full-v1",
         "run_id": "a462a464-db1e-4b9a-91b1-5a1b65a4475d",
         "workflow_run": "https://github.com/auldera/auldera-macos/actions/runs/44544033734"
-      }
-    },
-    {
-      "version": "0.1.0",
-      "build": "3126",
-      "channel": "nightly",
-      "pub_date": "Wed, 18 Nov 2026 15:17:51 +0000",
-      "title": "Auldera 0.1.0 (3126)",
-      "enclosure": {
-        "url": "https://releases.auldera.com/Auldera-0.1.0-3126.dmg",
-        "length": 86771374,
-        "type": "application/octet-stream",
-        "ed_signature": "KV7dPZHczqra5FmscEr2CDqQ5Iyo3oY5jq401RCeqJj7vWRpwG0D5IufAI3CxeAIxSGjQ8kk36aDBPr5OWjdBQ=="
-      },
-      "git_sha": "e608813f87352dd8262ac58b63d576e1715583a7",
-      "release_notes": [
-        "Topics and threads are gone: a meeting page. Topics and threads are gone: a meeting page now lists its decisions, actions and open questions. A meeting can belong to several projects, one Private setting r",
-        "When the Mac is too low on memory. When the Mac is too low on memory to run a plugin's view, diagnostics now record that the view was unavailable instead of reporting success.",
-        "Recordings keep every word from your microphone when. Recordings keep every word from your microphone when you connect or disconnect headphones or AirPods mid-meeting.",
-        "Plugins can now read your upcoming calendar, your. Plugins can now read your upcoming calendar, your projects, speaker names and whether Auldera is recording, and can ask Auldera questions, each behind its own p",
-        "A recording with a brief audio dropout that. A recording with a brief audio dropout that recovers within 10 seconds is now kept as complete, with the dropout noted.",
-        "Plus 10 smaller fixes. Small fixes and tidy-ups across the app."
-      ],
-      "whats_new": {
-        "build": "3126",
-        "date": "2026-11-18",
-        "headline": "15 improvements in this build.",
-        "items": [
-          {
-            "body": "Topics and threads are gone: a meeting page now lists its decisions, actions and open questions. A meeting can belong to several projects, one Private setting r",
-            "icon": "wand.and.stars",
-            "kind": "improved",
-            "title": "Topics and threads are gone: a meeting page"
-          },
-          {
-            "body": "When the Mac is too low on memory to run a plugin's view, diagnostics now record that the view was unavailable instead of reporting success.",
-            "icon": "wand.and.stars",
-            "kind": "improved",
-            "title": "When the Mac is too low on memory"
-          },
-          {
-            "body": "Recordings keep every word from your microphone when you connect or disconnect headphones or AirPods mid-meeting.",
-            "icon": "wand.and.stars",
-            "kind": "improved",
-            "title": "Recordings keep every word from your microphone when"
-          },
-          {
-            "body": "Plugins can now read your upcoming calendar, your projects, speaker names and whether Auldera is recording, and can ask Auldera questions, each behind its own p",
-            "icon": "wand.and.stars",
-            "kind": "improved",
-            "title": "Plugins can now read your upcoming calendar, your"
-          },
-          {
-            "body": "A recording with a brief audio dropout that recovers within 10 seconds is now kept as complete, with the dropout noted.",
-            "icon": "wand.and.stars",
-            "kind": "improved",
-            "title": "A recording with a brief audio dropout that"
-          },
-          {
-            "body": "Small fixes and tidy-ups across the app.",
-            "icon": "wrench.and.screwdriver",
-            "kind": "fixed",
-            "rollup": 10,
-            "title": "Plus 10 smaller fixes"
-          }
-        ],
-        "schemaVersion": 1,
-        "size": "large",
-        "version": "0.1.0"
-      },
-      "continuity": {
-        "status": "blocked",
-        "failure_stage": "guest_account_enrollment",
-        "coverage": "full-v1",
-        "run_id": "02708104-41d5-4c98-9880-e6ef46db9045",
-        "workflow_run": "https://github.com/auldera/auldera-macos/actions/runs/44330690947"
       }
     },
     {
