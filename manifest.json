@@ -6,6 +6,40 @@
   "entries": [
     {
       "version": "0.1.0",
+      "build": "3648",
+      "channel": "nightly",
+      "pub_date": "Wed, 16 Dec 2026 20:08:57 +0000",
+      "title": "Auldera 0.1.0 (3648)",
+      "enclosure": {
+        "url": "https://releases.auldera.com/Auldera-0.1.0-3648.dmg",
+        "length": 84696965,
+        "type": "application/octet-stream",
+        "ed_signature": "TPmHyb6sjs9fKJUg9IBNMEGii/SJVPC1ZOWrMtIzhMk5/GLzn0WBDi/rGOrbNJAvGMKJF1Sbs2yVEo2dWijODA=="
+      },
+      "git_sha": "eea714c9a9e3b930d6c82ab63c200e087caf915c",
+      "release_notes": [
+        "Plus 1 smaller fix. Small fixes and tidy-ups across the app."
+      ],
+      "whats_new": {
+        "build": "3648",
+        "date": "2026-12-16",
+        "headline": "1 improvements in this build.",
+        "items": [
+          {
+            "body": "Small fixes and tidy-ups across the app.",
+            "icon": "wrench.and.screwdriver",
+            "kind": "fixed",
+            "rollup": 1,
+            "title": "Plus 1 smaller fix"
+          }
+        ],
+        "schemaVersion": 1,
+        "size": "small",
+        "version": "0.1.0"
+      }
+    },
+    {
+      "version": "0.1.0",
       "build": "3542",
       "channel": "nightly",
       "pub_date": "Fri, 04 Dec 2026 05:59:16 +0000",
@@ -258,82 +292,6 @@
         "coverage": "full-v1",
         "run_id": "f8134c3f-b8f5-45b1-a24c-b3a886cb2681",
         "workflow_run": "https://github.com/auldera/auldera-macos/actions/runs/44927688125"
-      }
-    },
-    {
-      "version": "0.1.0",
-      "build": "3158",
-      "channel": "nightly",
-      "pub_date": "Thu, 19 Nov 2026 14:42:39 +0000",
-      "title": "Auldera 0.1.0 (3158)",
-      "enclosure": {
-        "url": "https://releases.auldera.com/Auldera-0.1.0-3158.dmg",
-        "length": 87014487,
-        "type": "application/octet-stream",
-        "ed_signature": "/yl76MlF8GotTJFAGqlk47w4I0apadmC9GRXNODf1iPAUgnyR1HHHIgbOg3ewzeEWta7jZy8iMO9DA5A3LAMAg=="
-      },
-      "git_sha": "f9f0d46f30003cc8938b96b6b91103069ed05798",
-      "release_notes": [
-        "The Brief now tells screen reader users when. The Brief now tells screen reader users when an earlier recording isn’t on this Mac.",
-        "Starting a scheduled recording keeps the project chosen. Starting a scheduled recording keeps the project chosen for that meeting.",
-        "Recording continues when the sample rate changes on. Recording continues when the sample rate changes on the same microphone. The recording marks any audio missed during the change.",
-        "Restore reporting, log export, and feedback commands in. Restore reporting, log export, and feedback commands in the Help menu.",
-        "Choose from 26 themes, from plain and high-contrast. Choose from 26 themes, from plain and high-contrast to bold colour and editor favourites like Nord and Catppuccin, each with a light and a dark version. Meeting",
-        "Plus 3 smaller fixes. Small fixes and tidy-ups across the app."
-      ],
-      "whats_new": {
-        "build": "3158",
-        "date": "2026-11-19",
-        "headline": "8 improvements in this build.",
-        "items": [
-          {
-            "body": "The Brief now tells screen reader users when an earlier recording isn’t on this Mac.",
-            "icon": "wand.and.stars",
-            "kind": "improved",
-            "title": "The Brief now tells screen reader users when"
-          },
-          {
-            "body": "Starting a scheduled recording keeps the project chosen for that meeting.",
-            "icon": "wand.and.stars",
-            "kind": "improved",
-            "title": "Starting a scheduled recording keeps the project chosen"
-          },
-          {
-            "body": "Recording continues when the sample rate changes on the same microphone. The recording marks any audio missed during the change.",
-            "icon": "wand.and.stars",
-            "kind": "improved",
-            "title": "Recording continues when the sample rate changes on"
-          },
-          {
-            "body": "Restore reporting, log export, and feedback commands in the Help menu.",
-            "icon": "wand.and.stars",
-            "kind": "improved",
-            "title": "Restore reporting, log export, and feedback commands in"
-          },
-          {
-            "body": "Choose from 26 themes, from plain and high-contrast to bold colour and editor favourites like Nord and Catppuccin, each with a light and a dark version. Meeting",
-            "icon": "wand.and.stars",
-            "kind": "improved",
-            "title": "Choose from 26 themes, from plain and high-contrast"
-          },
-          {
-            "body": "Small fixes and tidy-ups across the app.",
-            "icon": "wrench.and.screwdriver",
-            "kind": "fixed",
-            "rollup": 3,
-            "title": "Plus 3 smaller fixes"
-          }
-        ],
-        "schemaVersion": 1,
-        "size": "medium",
-        "version": "0.1.0"
-      },
-      "continuity": {
-        "status": "blocked",
-        "failure_stage": "guest_account_enrollment",
-        "coverage": "full-v1",
-        "run_id": "a462a464-db1e-4b9a-91b1-5a1b65a4475d",
-        "workflow_run": "https://github.com/auldera/auldera-macos/actions/runs/44544033734"
       }
     },
     {
