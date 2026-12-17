@@ -6,6 +6,40 @@
   "entries": [
     {
       "version": "0.1.0",
+      "build": "3676",
+      "channel": "nightly",
+      "pub_date": "Thu, 17 Dec 2026 16:15:08 +0000",
+      "title": "Auldera 0.1.0 (3676)",
+      "enclosure": {
+        "url": "https://releases.auldera.com/Auldera-0.1.0-3676.dmg",
+        "length": 51280435,
+        "type": "application/octet-stream",
+        "ed_signature": "8zeeTETXBRx5tntud6qPqbCuCPoIRl6s/9X9yloODvC3oCBTAtrxEVZPY52Q0BbhWIAyECVc6JLxUyuJkQuUCw=="
+      },
+      "git_sha": "39c076877ec3abaabc6cf11fd4eed975eec5de46",
+      "release_notes": [
+        "Plus 1 smaller fix. Small fixes and tidy-ups across the app."
+      ],
+      "whats_new": {
+        "build": "3676",
+        "date": "2026-12-17",
+        "headline": "1 improvements in this build.",
+        "items": [
+          {
+            "body": "Small fixes and tidy-ups across the app.",
+            "icon": "wrench.and.screwdriver",
+            "kind": "fixed",
+            "rollup": 1,
+            "title": "Plus 1 smaller fix"
+          }
+        ],
+        "schemaVersion": 1,
+        "size": "small",
+        "version": "0.1.0"
+      }
+    },
+    {
+      "version": "0.1.0",
       "build": "3671",
       "channel": "nightly",
       "pub_date": "Thu, 17 Dec 2026 04:30:04 +0000",
@@ -225,68 +259,6 @@
             "kind": "fixed",
             "rollup": 1,
             "title": "Plus 1 smaller fix"
-          }
-        ],
-        "schemaVersion": 1,
-        "size": "medium",
-        "version": "0.1.0"
-      }
-    },
-    {
-      "version": "0.1.0",
-      "build": "3356",
-      "channel": "nightly",
-      "pub_date": "Sat, 28 Nov 2026 14:47:20 +0000",
-      "title": "Auldera 0.1.0 (3356)",
-      "enclosure": {
-        "url": "https://releases.auldera.com/Auldera-0.1.0-3356.dmg",
-        "length": 84702469,
-        "type": "application/octet-stream",
-        "ed_signature": "WRmxaPOpicd5QMh5725vb+hP3ketc8CXHCdJixjfclcqus4OzCMvToq8hOgeTlZUEqNkkWBDhd+mcJ7ZrFj1Bg=="
-      },
-      "git_sha": "abc9a39463fdabad1f52f16eb0e4c1dc72d9f917",
-      "release_notes": [
-        "Inspect add-on and reminder diagnostics locally. Trace add-on incidents and missing meeting reminders with bounded local logs, status checks, and toggleable detailed logging.",
-        "One consistent view for every meeting. Open finished, saved, and shared meetings in one consistent page with clear feedback states and single-prompt bulk deletion in your Library.",
-        "Consistent wording across plugins and settings. See the same clear labels across plugin panels, meeting cards, the Plugins view, and Connected Apps in Settings.",
-        "Reliable meeting links and recording stop controls. Open meetings from notifications or links even when the window is closed, and stop only the active recording shown in the menu bar or widget.",
-        "Plus 3 smaller fixes. Clearer screen-reader announcements on Home and internal test and benchmark improvements."
-      ],
-      "whats_new": {
-        "build": "3356",
-        "date": "2026-11-28",
-        "headline": "Inspect local add-on diagnostics, open every meeting in one consistent view, and rely on sharper recording controls.",
-        "items": [
-          {
-            "body": "Trace add-on incidents and missing meeting reminders with bounded local logs, status checks, and toggleable detailed logging.",
-            "icon": "wrench.and.screwdriver",
-            "kind": "new",
-            "title": "Inspect add-on and reminder diagnostics locally"
-          },
-          {
-            "body": "Open finished, saved, and shared meetings in one consistent page with clear feedback states and single-prompt bulk deletion in your Library.",
-            "icon": "doc.text",
-            "kind": "improved",
-            "title": "One consistent view for every meeting"
-          },
-          {
-            "body": "See the same clear labels across plugin panels, meeting cards, the Plugins view, and Connected Apps in Settings.",
-            "icon": "square.grid.2x2",
-            "kind": "improved",
-            "title": "Consistent wording across plugins and settings"
-          },
-          {
-            "body": "Open meetings from notifications or links even when the window is closed, and stop only the active recording shown in the menu bar or widget.",
-            "icon": "play.circle",
-            "kind": "fixed",
-            "title": "Reliable meeting links and recording stop controls"
-          },
-          {
-            "body": "Clearer screen-reader announcements on Home and internal test and benchmark improvements.",
-            "icon": "wrench.and.screwdriver",
-            "kind": "fixed",
-            "rollup": 3,
-            "title": "Plus 3 smaller fixes"
           }
         ],
         "schemaVersion": 1,
