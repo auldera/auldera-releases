@@ -6,6 +6,75 @@
   "entries": [
     {
       "version": "0.1.0",
+      "build": "3671",
+      "channel": "nightly",
+      "pub_date": "Thu, 17 Dec 2026 04:30:04 +0000",
+      "title": "Auldera 0.1.0 (3671)",
+      "enclosure": {
+        "url": "https://releases.auldera.com/Auldera-0.1.0-3671.dmg",
+        "length": 51107511,
+        "type": "application/octet-stream",
+        "ed_signature": "Dp3qxbk3NdecJvz3ml0130LvssGbaF7pnOij+Ag9ymZ3fap9dhKjz87M3X1ml8uXU+IsZ7jZuDmIaNlWX2cqCA=="
+      },
+      "git_sha": "136faca0a4efa920a36f19162e34c61bf4550526",
+      "release_notes": [
+        "No user-facing change. No user-facing change.",
+        "Full library reloads now reuse the already-open meetings. Full library reloads now reuse the already-open meetings database connection instead of opening a new read-only database handle for every summarized meeting, el",
+        "Meeting notes now stay saved reliably when you. Meeting notes now stay saved reliably when you type quickly, use accented or international input methods, switch meetings, or quit the app.",
+        "Improves echo cancellation consistency during busy system moments. Improves echo cancellation consistency during busy system moments so a single delayed audio frame does not drop echo cancellation for the rest of the surroundin",
+        "Summaries after stopping a recording on 16–18 GB. Summaries after stopping a recording on 16–18 GB Macs now automatically fall back to the smaller on-device model whenever memory is under pressure, preventing l",
+        "Plus 6 smaller fixes. Small fixes and tidy-ups across the app."
+      ],
+      "whats_new": {
+        "build": "3671",
+        "date": "2026-12-17",
+        "headline": "11 improvements in this build.",
+        "items": [
+          {
+            "body": "No user-facing change.",
+            "icon": "wand.and.stars",
+            "kind": "improved",
+            "title": "No user-facing change"
+          },
+          {
+            "body": "Full library reloads now reuse the already-open meetings database connection instead of opening a new read-only database handle for every summarized meeting, el",
+            "icon": "wand.and.stars",
+            "kind": "improved",
+            "title": "Full library reloads now reuse the already-open meetings"
+          },
+          {
+            "body": "Meeting notes now stay saved reliably when you type quickly, use accented or international input methods, switch meetings, or quit the app.",
+            "icon": "wand.and.stars",
+            "kind": "improved",
+            "title": "Meeting notes now stay saved reliably when you"
+          },
+          {
+            "body": "Improves echo cancellation consistency during busy system moments so a single delayed audio frame does not drop echo cancellation for the rest of the surroundin",
+            "icon": "wand.and.stars",
+            "kind": "improved",
+            "title": "Improves echo cancellation consistency during busy system moments"
+          },
+          {
+            "body": "Summaries after stopping a recording on 16–18 GB Macs now automatically fall back to the smaller on-device model whenever memory is under pressure, preventing l",
+            "icon": "wand.and.stars",
+            "kind": "improved",
+            "title": "Summaries after stopping a recording on 16–18 GB"
+          },
+          {
+            "body": "Small fixes and tidy-ups across the app.",
+            "icon": "wrench.and.screwdriver",
+            "kind": "fixed",
+            "rollup": 6,
+            "title": "Plus 6 smaller fixes"
+          }
+        ],
+        "schemaVersion": 1,
+        "size": "large",
+        "version": "0.1.0"
+      }
+    },
+    {
+      "version": "0.1.0",
       "build": "3648",
       "channel": "nightly",
       "pub_date": "Wed, 16 Dec 2026 20:08:57 +0000",
@@ -223,75 +292,6 @@
         "schemaVersion": 1,
         "size": "medium",
         "version": "0.1.0"
-      }
-    },
-    {
-      "version": "0.1.0",
-      "build": "3173",
-      "channel": "nightly",
-      "pub_date": "Sat, 21 Nov 2026 17:43:46 +0000",
-      "title": "Auldera 0.1.0 (3173)",
-      "enclosure": {
-        "url": "https://releases.auldera.com/Auldera-0.1.0-3173.dmg",
-        "length": 87749675,
-        "type": "application/octet-stream",
-        "ed_signature": "XEf7A31NIxKOhBJnEyICO3taN9aA/2khp9y19KFcmjj3uitDwqu1B11eDOoG+okVoUFNRMrecx5LD40cMhY6Cg=="
-      },
-      "git_sha": "ea23bcc8b283b889166f37d2dba5debdf45cbbc4",
-      "release_notes": [
-        "Search transcripts, edit speakers, and export recordings. Search across saved transcripts, jump to cited words, name speakers, flag lines, play quoted audio, and export recordings from the meeting page.",
-        "Faster live meetings and reliable recording stops. Keep typing notes while a recording finishes, stop the exact recording you chose, and stay responsive throughout long live meetings.",
-        "Keyboard navigation across meetings and projects. Browse past meetings, organize projects, and prepare for upcoming conversations with consistent navigation and keyboard controls.",
-        "Dependable settings, plugin changes, and setup. See clear feedback for plugin and connected-app changes, turn feature providers off reliably, and keep your place during setup and updates.",
-        "Plus 2 smaller fixes. Asking questions from Canvas keeps the tab open, answer views stay under their answer, and saved-meeting question boxes match live meetings."
-      ],
-      "whats_new": {
-        "build": "3173",
-        "date": "2026-11-21",
-        "headline": "Search saved meeting transcripts, edit speakers, export recordings, and navigate projects with the keyboard.",
-        "items": [
-          {
-            "body": "Search across saved transcripts, jump to cited words, name speakers, flag lines, play quoted audio, and export recordings from the meeting page.",
-            "icon": "waveform",
-            "kind": "new",
-            "title": "Search transcripts, edit speakers, and export recordings"
-          },
-          {
-            "body": "Keep typing notes while a recording finishes, stop the exact recording you chose, and stay responsive throughout long live meetings.",
-            "icon": "mic",
-            "kind": "improved",
-            "title": "Faster live meetings and reliable recording stops"
-          },
-          {
-            "body": "Browse past meetings, organize projects, and prepare for upcoming conversations with consistent navigation and keyboard controls.",
-            "icon": "calendar",
-            "kind": "improved",
-            "title": "Keyboard navigation across meetings and projects"
-          },
-          {
-            "body": "See clear feedback for plugin and connected-app changes, turn feature providers off reliably, and keep your place during setup and updates.",
-            "icon": "gearshape",
-            "kind": "fixed",
-            "title": "Dependable settings, plugin changes, and setup"
-          },
-          {
-            "body": "Asking questions from Canvas keeps the tab open, answer views stay under their answer, and saved-meeting question boxes match live meetings.",
-            "icon": "wrench.and.screwdriver",
-            "kind": "fixed",
-            "rollup": 2,
-            "title": "Plus 2 smaller fixes"
-          }
-        ],
-        "schemaVersion": 1,
-        "size": "medium",
-        "version": "0.1.0"
-      },
-      "continuity": {
-        "status": "blocked",
-        "failure_stage": "guest_account_enrollment",
-        "coverage": "full-v1",
-        "run_id": "f8134c3f-b8f5-45b1-a24c-b3a886cb2681",
-        "workflow_run": "https://github.com/auldera/auldera-macos/actions/runs/44927688125"
       }
     },
     {
