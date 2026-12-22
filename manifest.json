@@ -6,6 +6,40 @@
   "entries": [
     {
       "version": "0.1.0",
+      "build": "3680",
+      "channel": "nightly",
+      "pub_date": "Tue, 22 Dec 2026 13:30:58 +0000",
+      "title": "Auldera 0.1.0 (3680)",
+      "enclosure": {
+        "url": "https://releases.auldera.com/Auldera-0.1.0-3680.dmg",
+        "length": 51422197,
+        "type": "application/octet-stream",
+        "ed_signature": "Uiof3neYr4oIdsTrE8fABAhNkmw98Wpe60flIWprX/W68MTIZfOINR0fEv65h75VAowh5SHRjRjuKbqtcU9RBA=="
+      },
+      "git_sha": "48f82ea8a499bf41376d13b8d9dc10a87fed4677",
+      "release_notes": [
+        "Plus 1 smaller fix. Small fixes and tidy-ups across the app."
+      ],
+      "whats_new": {
+        "build": "3680",
+        "date": "2026-12-22",
+        "headline": "1 improvements in this build.",
+        "items": [
+          {
+            "body": "Small fixes and tidy-ups across the app.",
+            "icon": "wrench.and.screwdriver",
+            "kind": "fixed",
+            "rollup": 1,
+            "title": "Plus 1 smaller fix"
+          }
+        ],
+        "schemaVersion": 1,
+        "size": "small",
+        "version": "0.1.0"
+      }
+    },
+    {
+      "version": "0.1.0",
       "build": "3678",
       "channel": "nightly",
       "pub_date": "Mon, 21 Dec 2026 16:31:57 +0000",
@@ -216,20 +250,6 @@
         "ed_signature": "VHbt0wxkq7IP2/v7ztcEA7WBdlUg8wcDIkqYM5uEXhJD6fgrDP8wc6Z1Rb3bipvw2jI6DcQCVSSIaddCTGOeBA=="
       },
       "git_sha": "94d4d9bbc23b3e504e5cf5dfd9c8a32bcaa48d90"
-    },
-    {
-      "version": "0.1.0",
-      "build": "3406",
-      "channel": "nightly",
-      "pub_date": "Wed, 02 Dec 2026 00:12:03 +0000",
-      "title": "Auldera 0.1.0 (3406)",
-      "enclosure": {
-        "url": "https://releases.auldera.com/Auldera-0.1.0-3406.dmg",
-        "length": 84355635,
-        "type": "application/octet-stream",
-        "ed_signature": "ygN26KCc+LFb9B04Wa22lhFf70V/WlA64EJHfCSYjcb4HnvxIpnEUATnIcLaK+S0HZyzpM9MZktCjApTahJ/BA=="
-      },
-      "git_sha": "f8be93c73fe9baea5e7ca120a43285f26af30537"
     },
     {
       "version": "0.1.0",
