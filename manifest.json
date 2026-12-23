@@ -6,6 +6,75 @@
   "entries": [
     {
       "version": "0.1.0",
+      "build": "3689",
+      "channel": "nightly",
+      "pub_date": "Wed, 23 Dec 2026 05:29:50 +0000",
+      "title": "Auldera 0.1.0 (3689)",
+      "enclosure": {
+        "url": "https://releases.auldera.com/Auldera-0.1.0-3689.dmg",
+        "length": 51807059,
+        "type": "application/octet-stream",
+        "ed_signature": "Lu7KfuD0xWTmUPW2jnCI5ysM7uBmREqyOIIEFkRDeWzz+9I6O5vYu0lgSc9G/cHQDbicbPnAturyAQVCPNCoCA=="
+      },
+      "git_sha": "9217de1d7abfb794edf86e66121a2ac5c0088a0c",
+      "release_notes": [
+        "Auldera opens faster and makes Record ready right. Auldera opens faster and makes Record ready right away, while checking for updates and preparing speech recognition in the background.",
+        "The workspace opens faster, stays smoother during live. The workspace opens faster, stays smoother during live recordings and long transcripts, searches inside long meetings almost instantly, and feels more responsiv",
+        "Recordings start faster with your first spoken words. Recordings start faster with your first spoken words appearing sooner, and live transcription runs more smoothly with lower power and disk usage during meetings",
+        "Your meeting library opens much faster, searching across. Your meeting library opens much faster, searching across past transcripts is quicker and uses less memory, and recording and saving notes stay more responsive.",
+        "Auldera opens faster on Mac, especially when offline. Auldera opens faster on Mac, especially when offline or on a slow connection, by checking for updates more quickly and loading background setup after the window",
+        "Plus 4 smaller fixes. Small fixes and tidy-ups across the app."
+      ],
+      "whats_new": {
+        "build": "3689",
+        "date": "2026-12-23",
+        "headline": "9 improvements in this build.",
+        "items": [
+          {
+            "body": "Auldera opens faster and makes Record ready right away, while checking for updates and preparing speech recognition in the background.",
+            "icon": "wand.and.stars",
+            "kind": "improved",
+            "title": "Auldera opens faster and makes Record ready right"
+          },
+          {
+            "body": "The workspace opens faster, stays smoother during live recordings and long transcripts, searches inside long meetings almost instantly, and feels more responsiv",
+            "icon": "wand.and.stars",
+            "kind": "improved",
+            "title": "The workspace opens faster, stays smoother during live"
+          },
+          {
+            "body": "Recordings start faster with your first spoken words appearing sooner, and live transcription runs more smoothly with lower power and disk usage during meetings",
+            "icon": "wand.and.stars",
+            "kind": "improved",
+            "title": "Recordings start faster with your first spoken words"
+          },
+          {
+            "body": "Your meeting library opens much faster, searching across past transcripts is quicker and uses less memory, and recording and saving notes stay more responsive.",
+            "icon": "wand.and.stars",
+            "kind": "improved",
+            "title": "Your meeting library opens much faster, searching across"
+          },
+          {
+            "body": "Auldera opens faster on Mac, especially when offline or on a slow connection, by checking for updates more quickly and loading background setup after the window",
+            "icon": "wand.and.stars",
+            "kind": "improved",
+            "title": "Auldera opens faster on Mac, especially when offline"
+          },
+          {
+            "body": "Small fixes and tidy-ups across the app.",
+            "icon": "wrench.and.screwdriver",
+            "kind": "fixed",
+            "rollup": 4,
+            "title": "Plus 4 smaller fixes"
+          }
+        ],
+        "schemaVersion": 1,
+        "size": "medium",
+        "version": "0.1.0"
+      }
+    },
+    {
+      "version": "0.1.0",
       "build": "3680",
       "channel": "nightly",
       "pub_date": "Tue, 22 Dec 2026 13:30:58 +0000",
@@ -236,20 +305,6 @@
         "ed_signature": "9Z7sZYT7Q5qAFHSrdSaE1UIYgpz2uL7FXjfp0jALkbbNwIKwrdemt8RjWXhBVrHS0/CrGAHJTvVgfO4AUgcxBA=="
       },
       "git_sha": "11c36e9529885bb52abc55cb89ba9746b109734a"
-    },
-    {
-      "version": "0.1.0",
-      "build": "3421",
-      "channel": "nightly",
-      "pub_date": "Wed, 02 Dec 2026 05:50:29 +0000",
-      "title": "Auldera 0.1.0 (3421)",
-      "enclosure": {
-        "url": "https://releases.auldera.com/Auldera-0.1.0-3421.dmg",
-        "length": 84689753,
-        "type": "application/octet-stream",
-        "ed_signature": "VHbt0wxkq7IP2/v7ztcEA7WBdlUg8wcDIkqYM5uEXhJD6fgrDP8wc6Z1Rb3bipvw2jI6DcQCVSSIaddCTGOeBA=="
-      },
-      "git_sha": "94d4d9bbc23b3e504e5cf5dfd9c8a32bcaa48d90"
     },
     {
       "version": "0.1.0",
